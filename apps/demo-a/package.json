@@ -12,7 +12,7 @@
   "dependencies": {
     "@zkaccount/sdk": "*",
     "@zkaccount/ui": "*",
-    "viem": "^2.37.3",
+    "viem": "^2.58.10",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
